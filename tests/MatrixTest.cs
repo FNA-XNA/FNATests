@@ -32,7 +32,7 @@
 			Matrix v2 = new Matrix(2f, 5f, 11f, 17f, 23f, 31f, 41f, 47f, 59f, 67f, 73f, 83f, 97f, 103f, 109f, 127f);
 			Assert.Result(v1 * v2);
 			Assert.Result(v1 * f);
-			Assert.Result(f * v2);
+			Assert.Result(v2 * f);
 			Assert.Result(v1 / v2);
 			Assert.Result(v1 / f);
 			Assert.Result(Matrix.Multiply(v1, v2));

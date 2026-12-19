@@ -34,7 +34,7 @@
     <ProjectReference Include="../FNA/FNA.NetFramework.csproj" />
   </ItemGroup>
 
-  <Target Name="BuildXNA" AfterTargets="CopyFilesToOutputDirectory">
+  <Target Name="BuildXNA" AfterTargets="CopyFilesToOutputDirectory" Condition="$([MSBuild]::IsOSPlatform('Windows'))">
     <MSBuild Projects="Test.XNA.csproj" RemoveProperties="TargetFramework" Properties="OutputPath=$(OutputPath)" />
   </Target>
 
